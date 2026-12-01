@@ -3,6 +3,15 @@
 All notable changes to this project are listed here. Data refreshes that only bring in new figures are not listed;
 see the pull requests labelled `data` for those.
 
+## Unreleased
+
+- bezel-charts is now pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart
+  and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests.
+  Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging
+- Charts redrawn with Bezel Charts 1.12.0. The numbers are unchanged; only small drawing details differ
+- The gas cuts chart's key now reads "Gas cut" and "15% goal", instead of the new library default of "Value" and
+  "Target"
+
 ## v1.0.0 (2026-11-11)
 
 Launch of Energy & the Economy, with the State of Europe's energy report and the January 2027 challenge.
