@@ -358,7 +358,7 @@ def gas_demand(d: dict) -> dict:
     cutters = countries[countries > 0]
     top = math.ceil(float(cutters.max()) / 5) * 5
     bullet = bc.bullet({k: v for k, v in cutters.items()}, target=15, zones=[5, 15], max=top, zone_labels=["Small cut", "Some way there", "Hit the 15% goal"],
-                       heading="How much each country cut its gas use, Aug 2022 to Mar 2024, against its usual use", suffix="%",
+                       series=["Gas cut", "15% goal"], heading="How much each country cut its gas use, Aug 2022 to Mar 2024, against its usual use", suffix="%",
                        decimals=0, width=WIDE, **THEME)
     hist = bc.histogram(countries.tolist(), bin_width=5, mark="median", heading="How many countries cut their gas use by how much",
                         suffix="%", width=WIDE, height=220, **THEME)
