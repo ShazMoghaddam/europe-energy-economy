@@ -1,0 +1,28 @@
+{
+  "options": {
+    "color": [
+      "#D9534F",
+      "#E8B92F",
+      "#2BB3A3"
+    ],
+    "goal": 58,
+    "heading": "EU gas storage in March 2026, against the 10-year average for the time of year",
+    "labels": [
+      "Full, March 2026"
+    ],
+    "max": 100,
+    "min": 0,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      30
+    ],
+    "width": 760,
+    "zones": [
+      40,
+      70
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

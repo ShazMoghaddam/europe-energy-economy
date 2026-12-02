@@ -1,0 +1,37 @@
+{
+  "options": {
+    "angleLabels": true,
+    "decimals": 0,
+    "heading": "How the EU's electricity changed from 2021 to 2025, TWh",
+    "height": 280,
+    "labels": [
+      "Coal",
+      "Gas",
+      "Oil",
+      "Nuclear",
+      "Hydro",
+      "Bio, other",
+      "Wind",
+      "Solar",
+      "Overall"
+    ],
+    "theme": "light",
+    "totals": [
+      "Overall"
+    ],
+    "values": [
+      -162,
+      -81,
+      -14,
+      -79,
+      -22,
+      -16,
+      92,
+      204,
+      0
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "waterfall"
+}

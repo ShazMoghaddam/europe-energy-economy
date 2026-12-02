@@ -1,0 +1,83 @@
+{
+  "options": {
+    "heading": "Russian gas and household gas bills, by country (Jan to Jun 2021 against Jan to Jun 2023)",
+    "height": 320,
+    "labels": [
+      "Belgium",
+      "Bulgaria",
+      "Czechia",
+      "Germany",
+      "Estonia",
+      "Greece",
+      "Spain",
+      "France",
+      "Hungary",
+      "Italy",
+      "Lithuania",
+      "Luxembourg",
+      "Latvia",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Sweden",
+      "Slovenia",
+      "Slovakia"
+    ],
+    "theme": "light",
+    "trend": true,
+    "width": 760,
+    "x": [
+      [
+        11.3,
+        79.8,
+        100,
+        65.4,
+        11.5,
+        40.5,
+        8.7,
+        23.7,
+        95,
+        40,
+        36.6,
+        18.7,
+        100,
+        29.7,
+        56.6,
+        13.6,
+        77.6,
+        9.8,
+        13.6,
+        68.9
+      ]
+    ],
+    "xLabel": "Gas from Russia in 2021, %",
+    "y": [
+      [
+        144.9,
+        138.9,
+        102.5,
+        90.1,
+        152.6,
+        164.4,
+        55.9,
+        51.1,
+        9.8,
+        39.5,
+        562.7,
+        99.8,
+        272.1,
+        94.3,
+        81.6,
+        84.5,
+        72.9,
+        52.2,
+        77.5,
+        38.9
+      ]
+    ],
+    "yLabel": "Rise in household gas prices, %"
+  },
+  "spec": "bezel-charts/1",
+  "type": "scatter"
+}

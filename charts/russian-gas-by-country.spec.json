@@ -1,0 +1,62 @@
+{
+  "options": {
+    "decimals": 0,
+    "goal": 41,
+    "goalLabel": "EU:",
+    "heading": "Share of each country's gas imports that came from Russia, 2021",
+    "horizontal": true,
+    "labels": [
+      "Czechia",
+      "Latvia",
+      "Hungary",
+      "Bulgaria",
+      "Romania",
+      "Finland",
+      "Slovakia",
+      "Germany",
+      "Poland",
+      "Greece",
+      "Italy",
+      "Lithuania",
+      "Netherlands",
+      "France",
+      "Luxembourg",
+      "Portugal",
+      "Slovenia",
+      "Estonia",
+      "Belgium",
+      "Sweden",
+      "Spain"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        100,
+        100,
+        95,
+        80,
+        78,
+        75,
+        69,
+        65,
+        57,
+        41,
+        40,
+        37,
+        30,
+        24,
+        19,
+        14,
+        14,
+        11,
+        11,
+        10,
+        9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
