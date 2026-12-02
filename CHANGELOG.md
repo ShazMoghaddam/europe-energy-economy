@@ -11,6 +11,14 @@ see the pull requests labelled `data` for those.
 - Charts redrawn with Bezel Charts 1.12.0. The numbers are unchanged; only small drawing details differ
 - The gas cuts chart's key now reads "Gas cut" and "15% goal", instead of the new library default of "Value" and
   "Target"
+- New Redraw charts workflow: on Dependabot's pull requests it redraws the charts, commits them to the same
+  pull request and runs the checks again. It stops without committing if anything other than the charts
+  changes. It uses the shared workflow from Bezel Charts 1.12.1, so a fix there reaches every project
+- Dependabot now gives bezel-charts a pull request of its own, checked monthly, and groups the other packages
+  and the GitHub Actions
+- The checks can be run by hand from the Actions tab
+- Removed the fixed random seed from the chart scripts. Bezel Charts has drawn the same SVG every time since
+  1.11.0, so it was no longer needed. The charts are unchanged
 
 ## v1.0.0 (2026-11-11)
 
