@@ -1,0 +1,44 @@
+{
+  "options": {
+    "binWidth": 5,
+    "heading": "How many countries cut their gas use by how much",
+    "height": 220,
+    "mark": "median",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        33.8,
+        31.4,
+        31,
+        29.6,
+        28.8,
+        27.2,
+        26.5,
+        23.3,
+        22.3,
+        22.2,
+        21.1,
+        21,
+        20.6,
+        19.4,
+        19.3,
+        18.7,
+        18.5,
+        17.5,
+        17.2,
+        16.8,
+        14.7,
+        11.8,
+        11.6,
+        10.2,
+        7.9,
+        5.7,
+        -9.5
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "histogram"
+}

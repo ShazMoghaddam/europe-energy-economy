@@ -1,0 +1,66 @@
+{
+  "options": {
+    "color": [
+      "#E8B92F",
+      "#D9534F",
+      "#2BB3A3"
+    ],
+    "decimals": 0,
+    "heading": "Profits of Europe's three biggest oil companies, $ billion",
+    "height": 260,
+    "labels": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "patterns": [
+      "solid",
+      "stripes",
+      "dots"
+    ],
+    "prefix": "$",
+    "series": [
+      "Shell",
+      "TotalEnergies",
+      "BP"
+    ],
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      [
+        16.5,
+        4.8,
+        19.3,
+        39.9,
+        28.2,
+        23.7,
+        18.5
+      ],
+      [
+        11.8,
+        4.1,
+        18.1,
+        36.2,
+        23.2,
+        18.3,
+        15.6
+      ],
+      [
+        10,
+        -5.7,
+        12.8,
+        27.7,
+        13.8,
+        8.9,
+        7.5
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

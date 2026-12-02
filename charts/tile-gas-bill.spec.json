@@ -1,0 +1,47 @@
+{
+  "options": {
+    "decimals": 1,
+    "delta": "inverse",
+    "deltaLabel": "since 2019",
+    "heading": "Home gas, cents per kWh",
+    "labels": [
+      "Jan to Jun 2019",
+      "Jul to Dec 2019",
+      "Jan to Jun 2020",
+      "Jul to Dec 2020",
+      "Jan to Jun 2021",
+      "Jul to Dec 2021",
+      "Jan to Jun 2022",
+      "Jul to Dec 2022",
+      "Jan to Jun 2023",
+      "Jul to Dec 2023",
+      "Jan to Jun 2024",
+      "Jul to Dec 2024",
+      "Jan to Jun 2025",
+      "Jul to Dec 2025",
+      "Jan to Jun 2026"
+    ],
+    "suffix": "c",
+    "theme": "light",
+    "values": [
+      6.7,
+      7.3,
+      6.5,
+      7,
+      6.4,
+      7.8,
+      8.5,
+      11.2,
+      11.6,
+      11.4,
+      11,
+      12.4,
+      11.4,
+      12.3,
+      11
+    ],
+    "width": 300
+  },
+  "spec": "bezel-charts/1",
+  "type": "spark"
+}

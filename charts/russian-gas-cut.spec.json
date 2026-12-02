@@ -1,0 +1,19 @@
+{
+  "options": {
+    "goal": 100,
+    "goalLabel": "Full ban, autumn 2027",
+    "heading": "How much of the EU's Russian gas has gone since 2021",
+    "labels": [
+      "Cut by 2024"
+    ],
+    "max": 100,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      75
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "progress"
+}

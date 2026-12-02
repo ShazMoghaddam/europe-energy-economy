@@ -1,0 +1,43 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "How much gas the EU used each year, billion cubic metres",
+    "height": 220,
+    "highlight": "none",
+    "labels": [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "showValues": true,
+    "theme": "light",
+    "values": [
+      [
+        346,
+        362,
+        382,
+        405,
+        391,
+        407,
+        396,
+        412,
+        356,
+        330,
+        332,
+        339
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

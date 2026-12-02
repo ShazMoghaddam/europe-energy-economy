@@ -1,0 +1,35 @@
+{
+  "options": {
+    "centerLabel": "TWh",
+    "color": [
+      "#5B5B66",
+      "#8E6CD8",
+      "#2BB3A3",
+      "#E8B92F",
+      "#3D8FD1",
+      "#7CB45C"
+    ],
+    "heading": "Where the EU's electricity came from in 2025",
+    "height": 220,
+    "labels": [
+      "Coal, gas and oil",
+      "Nuclear",
+      "Wind",
+      "Solar",
+      "Hydro",
+      "Bioenergy and other"
+    ],
+    "theme": "light",
+    "values": [
+      810,
+      652,
+      479,
+      367,
+      326,
+      162
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}
