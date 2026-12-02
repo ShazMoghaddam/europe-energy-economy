@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import json
 import math
-import random
 from pathlib import Path
 
 import pandas as pd
@@ -806,7 +805,6 @@ def fill(readme: str, name: str, block: str) -> str:
 
 
 def main() -> None:
-    random.seed(2026)  # bezel-charts gives gradients random ids; a fixed seed draws identical files every time
     d = load()
     report, blocks = write(d)
     REPORT.write_text(report, encoding="utf-8")
