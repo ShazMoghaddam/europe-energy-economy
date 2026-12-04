@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-26 19:21 UTC",
+  "fetched": "2026-12-04 06:52 UTC",
   "credit": "Sources: Eurostat (CC BY 4.0); Our World in Data, from Ember and the Energy Institute (CC BY 4.0); U.S. Energy Information Administration; International Monetary Fund, via FRED.",
   "files": {
     "energy_mix.csv": {
@@ -34,7 +34,7 @@
       "dataset": "nrg_ti_gasm",
       "title": "Natural gas imports - monthly data",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gasm/default/table?lang=en",
-      "updated": "2026-11-25",
+      "updated": "2026-12-03",
       "licence": "CC BY 4.0, (c) European Union",
       "description": "EU27 imports of natural gas by partner country, million cubic metres a month.",
       "rows": 16228
@@ -54,7 +54,7 @@
       "dataset": "nrg_cb_gasm",
       "title": "Gas supply, transformation and consumption - monthly data",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table?lang=en",
-      "updated": "2026-11-25",
+      "updated": "2026-12-03",
       "licence": "CC BY 4.0, (c) European Union",
       "description": "Inland consumption of natural gas (observed), million cubic metres a month.",
       "rows": 4546
@@ -71,15 +71,15 @@
         "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
         "note": "Natural gas, EU (Netherlands TTF), US dollars per million British thermal units"
       },
-      "rows": 202,
-      "last": "2026-10"
+      "rows": 203,
+      "last": "2026-11"
     },
     "brent_daily.csv": {
       "publisher": "U.S. Energy Information Administration, via FRED",
       "series": "MCOILBRENTEU, DCOILBRENTEU",
       "url": "https://fred.stlouisfed.org/series/MCOILBRENTEU",
-      "rows": 4275,
-      "last": "2026-11-24"
+      "rows": 4280,
+      "last": "2026-12-01"
     }
   }
 }
