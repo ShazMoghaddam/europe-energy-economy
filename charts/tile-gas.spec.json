@@ -4,7 +4,6 @@
     "delta": "none",
     "heading": "European gas, times normal",
     "labels": [
-      "Oct 2023",
       "Nov 2023",
       "Dec 2023",
       "Jan 2024",
@@ -39,12 +38,12 @@
       "Jun 2026",
       "Jul 2026",
       "Aug 2026",
-      "Sep 2026"
+      "Sep 2026",
+      "Oct 2026"
     ],
     "suffix": "×",
     "theme": "light",
     "values": [
-      2.25,
       2.3,
       1.9,
       1.6,
@@ -79,7 +78,8 @@
       2.53,
       3.01,
       3.51,
-      4.28
+      4.28,
+      4.81
     ],
     "width": 300
   },
