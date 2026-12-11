@@ -2,10 +2,9 @@
   "options": {
     "decimals": 0,
     "delta": "inverse",
-    "deltaLabel": "since Nov 2023",
+    "deltaLabel": "since Dec 2023",
     "heading": "Brent oil, $ a barrel",
     "labels": [
-      "Nov 2023",
       "Dec 2023",
       "Jan 2024",
       "Feb 2024",
@@ -40,12 +39,12 @@
       "Jul 2026",
       "Aug 2026",
       "Sep 2026",
-      "Oct 2026"
+      "Oct 2026",
+      "Nov 2026"
     ],
     "prefix": "$",
     "theme": "light",
     "values": [
-      82.94,
       77.63,
       80.12,
       83.48,
@@ -80,7 +79,8 @@
       83.76,
       91.08,
       114.16,
-      123.93
+      123.93,
+      95.66
     ],
     "width": 300
   },

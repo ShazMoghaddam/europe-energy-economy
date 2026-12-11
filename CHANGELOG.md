@@ -23,6 +23,8 @@ see the pull requests labelled `data` for those.
   exact data and options it was drawn from. If a future Bezel Charts release changes what a chart says, not
   just how it looks, the Redraw charts workflow stops and asks for a look instead of committing. Bezel Charts
   is now 1.13.0, which draws every chart exactly as before
+- The Refresh data workflow now commits the chart data snapshots (`charts/*.spec.json`) along with the charts.
+  Before, a data refresh left them out of date and the checks failed once it was merged
 
 ## v1.0.0 (2026-11-11)
 
