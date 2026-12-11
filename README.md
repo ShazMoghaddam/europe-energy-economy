@@ -55,7 +55,7 @@ mostly by Norway and American LNG, and a full ban starts in 2027.
 
 ### Gas cost 11.8 times its normal price in Aug 2022
 
-Then, in 2026, war in the Gulf sent oil to **$138** a barrel on 7 April. It averaged **$124** in Oct 2026.
+Then, in 2026, war in the Gulf sent oil to **$138** a barrel on 7 April. It averaged **$96** in Nov 2026.
 
 ![Oil and gas prices compared with normal](charts/oil-and-gas-prices.svg)
 

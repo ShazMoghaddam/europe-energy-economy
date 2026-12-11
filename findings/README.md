@@ -1,12 +1,12 @@
 # State of Europe's energy
 
-**From 2010 to Oct 2026: two wars, two price shocks, and a power system that changed faster than anyone expected.**
+**From 2010 to Nov 2026: two wars, two price shocks, and a power system that changed faster than anyone expected.**
 
 Every number and chart on this page is worked out from the data in [`data/`](../data) by [`build.py`](build.py), and
 redrawn when new figures come out. Charts are drawn with [bezel-charts](https://pypi.org/project/bezel-charts/), an
 open-source Python library created by Shaz Moghaddam, the author of this project.
 
-Data last downloaded: 2026-11-26 19:21 UTC.
+Data last downloaded: 2026-12-11 01:39 UTC.
 
 **In this report:** [1. The headline numbers](#1-the-headline-numbers) ·
 [2. What normal looked like](#2-what-normal-looked-like-2010-to-2021) ·
@@ -37,7 +37,7 @@ Data last downloaded: 2026-11-26 19:21 UTC.
 
 Each tile shows the latest figure, with the line behind it.
 
-- **Oil** averaged **$124** a barrel in Oct 2026, 2.2 times its 2015 to 2019 average.
+- **Oil** averaged **$96** a barrel in Nov 2026, 1.7 times its 2015 to 2019 average.
 - **Russia** supplied **41%** of the gas the EU imported in 2021. By 2024 it was **11%**.
 - **Households** paid **28.3 cents** per kWh for electricity in Jan to Jun 2026, up 29% on Jan to Jun 2021.
 - **Renewables** made **48%** of the EU's electricity in 2025, against 22% in 2010.
@@ -125,15 +125,15 @@ the world's oil and about **20%** of its LNG, including everything Qatar exports
 Each square is a day. A dark square means oil cost more than $100 a barrel that day. Markets are closed at weekends,
 so weekends take the price from the last weekday before them.
 
-- Oil cost more than $100 a barrel on **140 of the 327 days** so far this year, starting on
+- Oil cost more than $100 a barrel on **142 of the 341 days** so far this year, starting on
   12 March. Before the war, the last time it was over $100 was
   26 August 2022.
 - On 27 February, just before the strikes, Brent oil cost **$71** a barrel.
 - It peaked at **$138** on 7 April. A ceasefire in April and tankers moving again in June
   brought it back down. Then fighting started again at the end of August.
-- In Oct 2026 oil averaged **$124**, the highest monthly average since
-  Mar 2012, before allowing for inflation. The latest daily price, on
-  24 November 2026, was **$92**.
+- In Nov 2026 oil averaged **$96**, the highest monthly average since
+  Oct 2026, before allowing for inflation. The latest daily price, on
+  8 December 2026, was **$101**.
 
 This time Europe was hit through its gas storage. Countries fill underground stores over the summer to get through
 the winter. They were unusually empty when the war began: at the end of February the EU held
