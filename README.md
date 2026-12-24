@@ -140,6 +140,14 @@ Every chart is drawn with [bezel-charts](https://pypi.org/project/bezel-charts/)
 library by the same author, Shaz Moghaddam. It also comes as web components for websites:
 [github.com/ShazMoghaddam/bezel-charts](https://github.com/ShazMoghaddam/bezel-charts).
 
+### How the repo fits together
+
+<!-- bezel-diagram:start -->
+<!-- bezel-diagram:end -->
+
+Drawn by [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram) from [`bezel-diagram.yml`](bezel-diagram.yml),
+with a line of code behind every arrow.
+
 ---
 
 ## What's coming up
