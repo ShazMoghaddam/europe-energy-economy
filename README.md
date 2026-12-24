@@ -143,6 +143,51 @@ library by the same author, Shaz Moghaddam. It also comes as web components for 
 ### How the repo fits together
 
 <!-- bezel-diagram:start -->
+<!-- Written by Bezel Diagram. Change bezel-diagram.yml instead of this part, or your edits will be lost. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagram-dark.svg">
+  <img src="assets/diagram-light.svg" alt="Diagram of how Energy &#38; the Economy fits together. 12 parts of the repo in 5 groups: Data pipeline, Monthly challenge, Findings report, Community and Checks. Outside the repo: Energy data publishers and Readers and challengers. The main path goes from Energy data publishers to Data refresh, then Energy datasets, then Report builder, then Energy findings.">
+</picture>
+
+<details>
+<summary><strong>About this diagram</strong></summary>
+
+A free data challenge about Europe&#39;s energy: what it costs, where it comes from and who pays.
+
+**Repo:** [Energy &#38; the Economy](<https://github.com/ShazMoghaddam/europe-energy-economy>)<br>
+**Built with:** Python, Bezel Charts, GitHub Actions<br>
+**Made by:** Shaz Moghaddam<br>
+**Last checked by a person:** 23 December 2026
+
+**In words**
+
+12 parts of the repo in 5 groups: Data pipeline, Monthly challenge, Findings report, Community and Checks. Outside the repo: Energy data publishers and Readers and challengers. The main path goes from Energy data publishers to Data refresh, then Energy datasets, then Report builder, then Energy findings.
+
+- **Data pipeline:** Weekly refresh (automation), Data refresh (code that runs), Energy datasets (stored data)
+- **Monthly challenge:** Challenge starter (code that runs), Brief charts (code that runs), Monthly brief (something to read)
+- **Findings report:** Report builder (code that runs), Main README (something to read), Report charts (something to read), Energy findings (something to read)
+- **Community:** Community submissions (something to read)
+- **Checks:** Tests (pass or fail check)
+
+**Every arrow, with its proof** (the main path is in bold)
+
+| From | What happens | To | Proof in the code |
+|---|---|---|---|
+| Energy data publishers | **provide data** | Data refresh | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/data/fetch.py)<br><code>EUROSTAT = &#34;https&#58;//ec.europa.eu/eurostat/api/</code> |
+| Weekly refresh | runs weekly | Data refresh | [<code>.github/workflows/refresh.yml</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/.github/workflows/refresh.yml)<br><code>run: python data/fetch.py</code> |
+| Data refresh | **writes data** | Energy datasets | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/data/fetch.py)<br><code>frame.to&#95;csv(HERE / filename, index=False)</code> |
+| Energy datasets | gives prices | Challenge starter | [<code>challenges/2027-01-two-shocks/starter.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/challenges/2027-01-two-shocks/starter.py)<br><code>pd.read&#95;csv(ROOT / &#34;data&#34; / &#34;world&#95;prices.csv&#34;)</code> |
+| Energy datasets | gives prices | Brief charts | [<code>challenges/2027-01-two-shocks/make&#95;charts.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/challenges/2027-01-two-shocks/make_charts.py)<br><code>pd.read&#95;csv(ROOT / &#34;data&#34; / &#34;world&#95;prices.csv&#34;)</code> |
+| Brief charts | draws with Bezel Charts | Monthly brief | [<code>challenges/2027-01-two-shocks/make&#95;charts.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/challenges/2027-01-two-shocks/make_charts.py)<br><code>save(HERE / &#34;two-shocks.svg&#34;)</code> |
+| Energy datasets | **feeds report** | Report builder | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/findings/build.py)<br><code>pd.read&#95;csv(DATA / name, &#42;&#42;kw)</code> |
+| Report builder | updates findings | Main README | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/findings/build.py)<br><code>README.write&#95;text(text, encoding=&#34;utf-8&#34;)</code> |
+| Report builder | draws with Bezel Charts | Report charts | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/findings/build.py)<br><code>Charts go into charts/ as SVG files, made with bezel-charts</code> |
+| Report builder | **writes report** | Energy findings | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/findings/build.py)<br><code>REPORT.write&#95;text(report, encoding=&#34;utf-8&#34;)</code> |
+| Energy findings | checked by | Tests | [<code>tests/test&#95;findings.py</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/tests/test_findings.py)<br><code>return (ROOT / &#34;findings&#34; / &#34;README.md&#34;).read&#95;text(encoding=&#34;utf-8&#34;)</code> |
+| Readers and challengers | run it | Challenge starter | [<code>challenges/2027-01-two-shocks/README.md</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/challenges/2027-01-two-shocks/README.md)<br><code>python3 challenges/2027-01-two-shocks/starter.py</code> |
+| Readers and challengers | share work | Community submissions | [<code>CONTRIBUTING.md</code>](https://github.com/ShazMoghaddam/europe-energy-economy/blob/HEAD/CONTRIBUTING.md)<br><code>submissions/YYYY-MM/your-github-username/</code> |
+
+</details>
 <!-- bezel-diagram:end -->
 
 Drawn by [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram) from [`bezel-diagram.yml`](bezel-diagram.yml),
