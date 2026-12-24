@@ -5,6 +5,9 @@ see the pull requests labelled `data` for those.
 
 ## Unreleased
 
+- New diagram in the README showing how the repo fits together, with a line of code behind every arrow. Bezel
+  Diagram draws it from `bezel-diagram.yml`, redraws it in the same pull request when that file changes, and leaves
+  a comment when it may be out of date
 - bezel-charts is now pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart
   and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests.
   Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging
