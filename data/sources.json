@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24 15:45 UTC",
+  "fetched": "2026-12-31 16:29 UTC",
   "credit": "Sources: Eurostat (CC BY 4.0); Our World in Data, from Ember and the Energy Institute (CC BY 4.0); U.S. Energy Information Administration; International Monetary Fund, via FRED.",
   "files": {
     "energy_mix.csv": {
@@ -13,7 +13,7 @@
       "electricity": {
         "publisher": "Eurostat",
         "dataset": "nrg_pc_204",
-        "title": "Electricity prices for household consumers - bi-annual data",
+        "title": "Electricity prices for household consumers - half-yearly data",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
         "updated": "2026-10-19",
         "licence": "CC BY 4.0, (c) European Union"
@@ -21,7 +21,7 @@
       "gas": {
         "publisher": "Eurostat",
         "dataset": "nrg_pc_202",
-        "title": "Gas prices for household consumers - bi-annual data",
+        "title": "Gas prices for household consumers - half-yearly data",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_202/default/table?lang=en",
         "updated": "2026-10-19",
         "licence": "CC BY 4.0, (c) European Union"
@@ -78,8 +78,8 @@
       "publisher": "U.S. Energy Information Administration, via FRED",
       "series": "MCOILBRENTEU, DCOILBRENTEU",
       "url": "https://fred.stlouisfed.org/series/MCOILBRENTEU",
-      "rows": 4295,
-      "last": "2026-12-22"
+      "rows": 4298,
+      "last": "2026-12-29"
     }
   }
 }
